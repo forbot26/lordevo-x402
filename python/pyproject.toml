@@ -1,0 +1,38 @@
+[project]
+name = "lordevo-x402"
+version = "0.1.0"
+description = "Client for Lordevo's pay-per-call web, DNS, email and domain checks for AI agents: 33 tools from $0.01, paid with x402 (USDC on Base). LangChain and CrewAI tools included."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Lordevo", email = "hello@lordevo.com" }]
+keywords = ["x402", "ai-agents", "mcp", "a2a", "langchain", "crewai", "seo", "security", "dns", "robots.txt", "usdc", "base"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+  "Intended Audience :: Developers",
+  "Topic :: Internet :: WWW/HTTP",
+]
+dependencies = ["httpx>=0.27"]
+
+[project.optional-dependencies]
+pay = ["x402[httpx,requests,evm]>=2.25", "eth-account>=0.13"]
+langchain = ["langchain-core>=0.3"]
+crewai = ["crewai>=0.80"]
+
+[project.urls]
+Homepage = "https://shop.lordevo.com"
+Source = "https://github.com/forbot26/lordevo-x402"
+Issues = "https://github.com/forbot26/lordevo-x402/issues"
+Documentation = "https://shop.lordevo.com/llms.txt"
+
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["lordevo_x402"]
+
+[tool.hatch.build.targets.sdist]
+include = ["lordevo_x402", "tests", "README.md", "LICENSE", "pyproject.toml"]

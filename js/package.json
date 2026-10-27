@@ -1,0 +1,20 @@
+{
+  "name": "lordevo-x402",
+  "version": "0.1.0",
+  "description": "Client for Lordevo's pay-per-call web, DNS, email and domain checks for AI agents: 33 tools from $0.01, paid with x402 (USDC on Base). No account or API key.",
+  "type": "module",
+  "main": "src/index.js",
+  "types": "src/index.d.ts",
+  "exports": { ".": { "types": "./src/index.d.ts", "default": "./src/index.js" } },
+  "files": ["src", "README.md", "LICENSE"],
+  "keywords": ["x402", "ai-agents", "mcp", "a2a", "robots.txt", "link-check", "dns", "email-validation", "ssl", "rdap", "seo", "security", "base", "usdc"],
+  "license": "MIT",
+  "author": "Lordevo <hello@lordevo.com>",
+  "homepage": "https://shop.lordevo.com",
+  "repository": { "type": "git", "url": "git+https://github.com/forbot26/lordevo-x402.git", "directory": "js" },
+  "bugs": { "url": "https://github.com/forbot26/lordevo-x402/issues" },
+  "engines": { "node": ">=20.10" },
+  "peerDependencies": { "@x402/fetch": ">=2.20.0", "@x402/evm": ">=2.20.0", "viem": ">=2.0.0" },
+  "peerDependenciesMeta": { "@x402/fetch": { "optional": true }, "@x402/evm": { "optional": true }, "viem": { "optional": true } },
+  "scripts": { "test": "node --test test/" }
+}

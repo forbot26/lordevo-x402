@@ -1,0 +1,43 @@
+{
+  "name": "elizaos-plugin-lordevo",
+  "version": "0.1.0",
+  "description": "ElizaOS plugin: $0.01 pre-flight web checks (robots.txt gate, link check, URL trust, DNS, email validation, SSL) paid with x402.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "license": "MIT",
+  "dependencies": {
+    "@elizaos/core": "^1.0.0",
+    "@x402/fetch": "^2.28.0",
+    "@x402/evm": "^2.28.0",
+    "viem": "^2.0.0"
+  },
+  "agentConfig": {
+    "pluginType": "elizaos:plugin:1.0.0",
+    "pluginParameters": {
+      "LORDEVO_WALLET_PRIVATE_KEY": {
+        "type": "string",
+        "description": "Base wallet key that pays x402 (USDC). Keep it secret."
+      },
+      "LORDEVO_MAX_PRICE_USD": {
+        "type": "string",
+        "description": "Per-call cap, default 0.02"
+      }
+    }
+  },
+  "keywords": [
+    "elizaos",
+    "elizaos-plugin",
+    "x402",
+    "ai-agents",
+    "seo",
+    "security"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/forbot26/lordevo-x402.git",
+    "directory": "elizaos"
+  },
+  "homepage": "https://shop.lordevo.com",
+  "author": "Lordevo <hello@lordevo.com>"
+}

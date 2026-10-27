@@ -1,0 +1,11 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.lordevo/shop",
+  "title": "Lordevo Shop (x402 pay-per-call)",
+  "description": "33 pay-per-call web/DNS/email checks for agents from $0.01: robots gate, links, DNS, SSL, RDAP.",
+  "websiteUrl": "https://shop.lordevo.com",
+  "version": "1.1.0",
+  "remotes": [
+    { "type": "streamable-http", "url": "https://shop.lordevo.com/mcp" }
+  ]
+}

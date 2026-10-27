@@ -1,0 +1,402 @@
+{
+ "source": "https://shop.lordevo.com/catalog.json",
+ "generated": "2026-10-27",
+ "tools": [
+  {
+   "slug": "site-check",
+   "mcp_tool": "site_check",
+   "param": "url",
+   "param_description": "Public http(s) URL or bare domain, e.g. https://example.com",
+   "options": {},
+   "price_usd": 0.03,
+   "title": "Site check: trust + AI readiness + security headers (recommended start)",
+   "ai": false,
+   "category": "website"
+  },
+  {
+   "slug": "agent-readiness",
+   "mcp_tool": "agent_readiness",
+   "param": "url",
+   "param_description": "Public http(s) URL or bare domain, e.g. https://example.com",
+   "options": {},
+   "price_usd": 0.03,
+   "title": "Agent readiness / AI visibility score (GEO)",
+   "ai": false,
+   "category": "seo"
+  },
+  {
+   "slug": "url-trust",
+   "mcp_tool": "url_trust",
+   "param": "url",
+   "param_description": "Public http(s) URL or bare domain, e.g. https://example.com",
+   "options": {},
+   "price_usd": 0.01,
+   "title": "URL trust check before you click or pay (safe / caution / risky)",
+   "ai": false,
+   "category": "security"
+  },
+  {
+   "slug": "can-fetch",
+   "mcp_tool": "can_fetch",
+   "param": "url",
+   "param_description": "Public http(s) URL or bare domain, e.g. https://example.com",
+   "options": {},
+   "price_usd": 0.01,
+   "title": "Can I fetch this URL? robots.txt + AI-crawler permission gate",
+   "ai": false,
+   "category": "web-scraping"
+  },
+  {
+   "slug": "link-check",
+   "mcp_tool": "link_check",
+   "param": "url",
+   "param_description": "Public http(s) URL or bare domain, e.g. https://example.com",
+   "options": {},
+   "price_usd": 0.01,
+   "title": "Link check: is it alive, where does it really go (redirects resolved)",
+   "ai": false,
+   "category": "web"
+  },
+  {
+   "slug": "dns-lookup",
+   "mcp_tool": "dns_lookup",
+   "param": "host",
+   "param_description": "Public host name, e.g. example.com or www.example.com (a URL also works)",
+   "options": {
+    "type": {
+     "enum": [
+      "ALL",
+      "A",
+      "AAAA",
+      "CNAME",
+      "MX",
+      "TXT",
+      "NS",
+      "SOA",
+      "CAA"
+     ],
+     "default": "ALL",
+     "description": "Record type (default ALL = A, AAAA, CNAME, MX, TXT, NS, SOA, CAA)"
+    }
+   },
+   "price_usd": 0.01,
+   "title": "DNS lookup (A, AAAA, CNAME, MX, TXT, NS, SOA, CAA)",
+   "ai": false,
+   "category": "dns"
+  },
+  {
+   "slug": "email-validate",
+   "mcp_tool": "email_validate",
+   "param": "email",
+   "param_description": "Email address, e.g. jane@example.com",
+   "options": {},
+   "price_usd": 0.01,
+   "title": "Email address validation (syntax + domain + MX, no SMTP probing)",
+   "ai": false,
+   "category": "email"
+  },
+  {
+   "slug": "ssl-cert",
+   "mcp_tool": "ssl_cert",
+   "param": "host",
+   "param_description": "Public host name, e.g. example.com or www.example.com (a URL also works)",
+   "options": {},
+   "price_usd": 0.01,
+   "title": "SSL/TLS certificate check (expiry, issuer, SANs, chain)",
+   "ai": false,
+   "category": "security"
+  },
+  {
+   "slug": "domain-rdap",
+   "mcp_tool": "domain_rdap",
+   "param": "domain",
+   "param_description": "Domain name, e.g. example.com (a URL or email address also works)",
+   "options": {},
+   "price_usd": 0.01,
+   "title": "Domain age, registrar and expiry (RDAP)",
+   "ai": false,
+   "category": "domain"
+  },
+  {
+   "slug": "ip-info",
+   "mcp_tool": "ip_info",
+   "param": "ip",
+   "param_description": "Public IPv4 or IPv6 address, e.g. 8.8.8.8",
+   "options": {},
+   "price_usd": 0.01,
+   "title": "IP address owner and network (RDAP + reverse DNS)",
+   "ai": false,
+   "category": "network"
+  },
+  {
+   "slug": "links-batch",
+   "mcp_tool": "links_batch",
+   "param": "urls",
+   "param_description": "1-10 public http(s) URLs, comma-separated",
+   "options": {},
+   "price_usd": 0.02,
+   "title": "Batch link check (up to 10 URLs per call)",
+   "ai": false,
+   "category": "web"
+  },
+  {
+   "slug": "broken-links",
+   "mcp_tool": "broken_links",
+   "param": "url",
+   "param_description": "Public http(s) URL or bare domain, e.g. https://example.com",
+   "options": {},
+   "price_usd": 0.02,
+   "title": "Broken links on a page (up to 40 links checked)",
+   "ai": false,
+   "category": "seo"
+  },
+  {
+   "slug": "sitemap-urls",
+   "mcp_tool": "sitemap_urls",
+   "param": "url",
+   "param_description": "Public http(s) URL or bare domain, e.g. https://example.com",
+   "options": {},
+   "price_usd": 0.01,
+   "title": "Sitemap URL extractor (robots.txt + sitemap index)",
+   "ai": false,
+   "category": "web-scraping"
+  },
+  {
+   "slug": "link-preview",
+   "mcp_tool": "link_preview",
+   "param": "url",
+   "param_description": "Public http(s) URL or bare domain, e.g. https://example.com",
+   "options": {},
+   "price_usd": 0.01,
+   "title": "Link preview / unfurl (title, description, image, favicon, logo)",
+   "ai": false,
+   "category": "web-scraping"
+  },
+  {
+   "slug": "readability",
+   "mcp_tool": "readability",
+   "param": "url",
+   "param_description": "Public http(s) URL or bare domain, e.g. https://example.com",
+   "options": {},
+   "price_usd": 0.01,
+   "title": "Readability and word count (Flesch, reading time, top terms)",
+   "ai": false,
+   "category": "content"
+  },
+  {
+   "slug": "structured-data",
+   "mcp_tool": "structured_data",
+   "param": "url",
+   "param_description": "Public http(s) URL or bare domain, e.g. https://example.com",
+   "options": {},
+   "price_usd": 0.01,
+   "title": "Structured data extractor (JSON-LD, microdata, RDFa)",
+   "ai": false,
+   "category": "seo"
+  },
+  {
+   "slug": "canonical-check",
+   "mcp_tool": "canonical_check",
+   "param": "url",
+   "param_description": "Public http(s) URL or bare domain, e.g. https://example.com",
+   "options": {},
+   "price_usd": 0.01,
+   "title": "Canonical, hreflang and indexability check",
+   "ai": false,
+   "category": "seo"
+  },
+  {
+   "slug": "cors-check",
+   "mcp_tool": "cors_check",
+   "param": "url",
+   "param_description": "Public http(s) URL or bare domain, e.g. https://example.com",
+   "options": {
+    "origin": {
+     "pattern": "^https?://[a-zA-Z0-9.-]+(:\\d{1,5})?$",
+     "default": "https://example.com",
+     "description": "Origin to test, e.g. https://app.example.com"
+    },
+    "method": {
+     "enum": [
+      "GET",
+      "POST",
+      "PUT",
+      "PATCH",
+      "DELETE"
+     ],
+     "default": "GET",
+     "description": "Method for the preflight"
+    }
+   },
+   "price_usd": 0.01,
+   "title": "CORS check (preflight + allowed origins)",
+   "ai": false,
+   "category": "security"
+  },
+  {
+   "slug": "http-ping",
+   "mcp_tool": "http_ping",
+   "param": "url",
+   "param_description": "Public http(s) URL or bare domain, e.g. https://example.com",
+   "options": {},
+   "price_usd": 0.01,
+   "title": "HTTP ping: up or down, status and timings (DNS, TCP, TLS, TTFB)",
+   "ai": false,
+   "category": "monitoring"
+  },
+  {
+   "slug": "domain-lookalike",
+   "mcp_tool": "domain_lookalike",
+   "param": "host",
+   "param_description": "Public host name, e.g. example.com or www.example.com (a URL also works)",
+   "options": {},
+   "price_usd": 0.01,
+   "title": "Lookalike / homograph domain check (punycode, mixed scripts, brand typos)",
+   "ai": false,
+   "category": "security"
+  },
+  {
+   "slug": "myr-rates",
+   "mcp_tool": "myr_rates",
+   "param": "currency",
+   "param_description": "3-letter currency code (e.g. USD, SGD, EUR) or ALL",
+   "options": {},
+   "price_usd": 0.01,
+   "title": "Malaysian ringgit exchange rates + OPR (Bank Negara Malaysia data)",
+   "ai": false,
+   "category": "finance"
+  },
+  {
+   "slug": "verdict-card",
+   "mcp_tool": "verdict_card",
+   "param": "url",
+   "param_description": "Public http(s) URL or bare domain, e.g. https://example.com",
+   "options": {},
+   "price_usd": 0.02,
+   "title": "Shareable site verdict card (grade + one-liner, SVG)",
+   "ai": true,
+   "category": "ai"
+  },
+  {
+   "slug": "page-markdown",
+   "mcp_tool": "page_markdown",
+   "param": "url",
+   "param_description": "Public http(s) URL or bare domain, e.g. https://example.com",
+   "options": {},
+   "price_usd": 0.01,
+   "title": "Page to Markdown (main content)",
+   "ai": false,
+   "category": "web-scraping"
+  },
+  {
+   "slug": "page-meta",
+   "mcp_tool": "page_meta",
+   "param": "url",
+   "param_description": "Public http(s) URL or bare domain, e.g. https://example.com",
+   "options": {},
+   "price_usd": 0.01,
+   "title": "Page metadata + Markdown",
+   "ai": false,
+   "category": "web"
+  },
+  {
+   "slug": "email-auth",
+   "mcp_tool": "email_auth",
+   "param": "domain",
+   "param_description": "Domain name, e.g. example.com (a URL or email address also works)",
+   "options": {},
+   "price_usd": 0.01,
+   "title": "Email authentication check (SPF, DKIM, DMARC)",
+   "ai": false,
+   "category": "security"
+  },
+  {
+   "slug": "security-headers",
+   "mcp_tool": "security_headers",
+   "param": "url",
+   "param_description": "Public http(s) URL or bare domain, e.g. https://example.com",
+   "options": {},
+   "price_usd": 0.01,
+   "title": "Security headers + TLS quick grade",
+   "ai": false,
+   "category": "security"
+  },
+  {
+   "slug": "tech-stack",
+   "mcp_tool": "tech_stack",
+   "param": "url",
+   "param_description": "Public http(s) URL or bare domain, e.g. https://example.com",
+   "options": {},
+   "price_usd": 0.02,
+   "title": "Tech stack detection",
+   "ai": false,
+   "category": "web"
+  },
+  {
+   "slug": "seo-page",
+   "mcp_tool": "seo_page",
+   "param": "url",
+   "param_description": "Public http(s) URL or bare domain, e.g. https://example.com",
+   "options": {},
+   "price_usd": 0.02,
+   "title": "On-page SEO check (one page)",
+   "ai": false,
+   "category": "seo"
+  },
+  {
+   "slug": "site-snapshot",
+   "mcp_tool": "site_snapshot",
+   "param": "url",
+   "param_description": "Public http(s) URL or bare domain, e.g. https://example.com",
+   "options": {},
+   "price_usd": 0.03,
+   "title": "Site snapshot (SEO + security + tech + email)",
+   "ai": false,
+   "category": "web"
+  },
+  {
+   "slug": "page-quality",
+   "mcp_tool": "page_quality",
+   "param": "url",
+   "param_description": "Public http(s) URL or bare domain, e.g. https://example.com",
+   "options": {},
+   "price_usd": 0.01,
+   "title": "Page quality verdict (AI)",
+   "ai": true,
+   "category": "ai"
+  },
+  {
+   "slug": "site-verdict",
+   "mcp_tool": "site_verdict",
+   "param": "url",
+   "param_description": "Public http(s) URL or bare domain, e.g. https://example.com",
+   "options": {},
+   "price_usd": 0.02,
+   "title": "Is this a legit business site? (AI trust verdict)",
+   "ai": true,
+   "category": "ai"
+  },
+  {
+   "slug": "seo-audit-lite",
+   "mcp_tool": "seo_audit_lite",
+   "param": "url",
+   "param_description": "Public http(s) URL or bare domain, e.g. https://example.com",
+   "options": {},
+   "price_usd": 0.03,
+   "title": "SEO Audit LITE (top 10 issues, one page)",
+   "ai": false,
+   "category": "seo"
+  },
+  {
+   "slug": "security-scan-lite",
+   "mcp_tool": "security_scan_lite",
+   "param": "url",
+   "param_description": "Public http(s) URL or bare domain, e.g. https://example.com",
+   "options": {},
+   "price_usd": 0.03,
+   "title": "Website Security Scan LITE (passive summary)",
+   "ai": false,
+   "category": "security"
+  }
+ ]
+}
