@@ -1,43 +1,29 @@
 {
   "name": "elizaos-plugin-lordevo",
   "version": "0.1.0",
-  "description": "ElizaOS plugin: $0.01 pre-flight web checks (robots.txt gate, link check, URL trust, DNS, email validation, SSL) paid with x402.",
+  "description": "elizaOS plugin: pay-per-call website and domain checks (robots.txt gate, link check, DNS, email, SSL, RDAP, SEO/security) from shop.lordevo.com, paid with x402 in USDC on Base. Free router action included.",
   "type": "module",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
+  "exports": { ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" } },
+  "files": ["dist", "README.md", "LICENSE"],
+  "keywords": ["elizaos", "elizaos-plugin", "plugin", "x402", "ai-agents", "seo", "security", "dns", "robots.txt"],
   "license": "MIT",
-  "dependencies": {
-    "@elizaos/core": "^1.0.0",
-    "@x402/fetch": "^2.28.0",
-    "@x402/evm": "^2.28.0",
-    "viem": "^2.0.0"
-  },
+  "author": "Lordevo <hello@lordevo.com>",
+  "homepage": "https://shop.lordevo.com",
+  "repository": { "type": "git", "url": "git+https://github.com/forbot26/lordevo-x402.git", "directory": "elizaos" },
+  "bugs": { "url": "https://github.com/forbot26/lordevo-x402/issues" },
+  "engines": { "node": ">=20.10" },
+  "dependencies": { "lordevo-x402": "^0.1.0", "@x402/fetch": "^2.28.0", "@x402/evm": "^2.28.0", "viem": "^2.0.0" },
+  "peerDependencies": { "@elizaos/core": ">=1.4.0 <2" },
+  "devDependencies": { "@elizaos/core": "1.7.2", "typescript": "^5.6.0" },
+  "scripts": { "build": "tsc -p tsconfig.json", "test": "npm run build && node --test" },
   "agentConfig": {
     "pluginType": "elizaos:plugin:1.0.0",
     "pluginParameters": {
-      "LORDEVO_WALLET_PRIVATE_KEY": {
-        "type": "string",
-        "description": "Base wallet key that pays x402 (USDC). Keep it secret."
-      },
-      "LORDEVO_MAX_PRICE_USD": {
-        "type": "string",
-        "description": "Per-call cap, default 0.02"
-      }
+      "LORDEVO_WALLET_PRIVATE_KEY": { "type": "string", "description": "Base wallet private key that pays x402 (USDC). Only needed for LORDEVO_CHECK. Keep it secret.", "required": false, "sensitive": true },
+      "LORDEVO_MAX_PRICE_USD": { "type": "string", "description": "Per-call price cap in USD, default 0.02", "required": false },
+      "LORDEVO_BASE_URL": { "type": "string", "description": "Override the shop URL (default https://shop.lordevo.com)", "required": false }
     }
-  },
-  "keywords": [
-    "elizaos",
-    "elizaos-plugin",
-    "x402",
-    "ai-agents",
-    "seo",
-    "security"
-  ],
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/forbot26/lordevo-x402.git",
-    "directory": "elizaos"
-  },
-  "homepage": "https://shop.lordevo.com",
-  "author": "Lordevo <hello@lordevo.com>"
+  }
 }
