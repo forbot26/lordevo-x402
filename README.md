@@ -8,7 +8,7 @@ Clients and agent-framework integrations for **[shop.lordevo.com](https://shop.l
 | [`python/`](python) | Python client (sync and async), with LangChain and CrewAI tools | `pip install "lordevo-x402[pay]"` ([PyPI](https://pypi.org/project/lordevo-x402/)) |
 | [`agentkit/`](agentkit) | Coinbase AgentKit action provider (draft) | see folder |
 | [`elizaos/`](elizaos) | elizaOS plugin (core 1.x) | `npm i elizaos-plugin-lordevo` |
-| [`mcp-registry/`](mcp-registry) | MCP Registry `server.json` (not published) | see folder |
+| [`mcp-registry/`](mcp-registry) | MCP Registry entry `com.lordevo/shop` (published) | [registry](https://registry.modelcontextprotocol.io/v0/servers?search=com.lordevo/shop) |
 
 ## Quickstart
 
