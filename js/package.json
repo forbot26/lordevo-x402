@@ -16,5 +16,5 @@
   "engines": { "node": ">=20.10" },
   "peerDependencies": { "@x402/fetch": ">=2.20.0", "@x402/evm": ">=2.20.0", "viem": ">=2.0.0" },
   "peerDependenciesMeta": { "@x402/fetch": { "optional": true }, "@x402/evm": { "optional": true }, "viem": { "optional": true } },
-  "scripts": { "test": "node --test test/" }
+  "scripts": { "test": "node --test" }
 }
