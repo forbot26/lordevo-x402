@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.lordevo/shop",
   "title": "Lordevo Shop (x402 website checks)",
-  "description": "33 paid x402 web/DNS/email/SSL checks for agents from $0.01 per call, plus 2 free tools.",
+  "description": "Pay-per-call website checks, web fetch and data tools for AI agents (x402, USDC on Base).",
   "websiteUrl": "https://shop.lordevo.com",
   "repository": { "url": "https://github.com/forbot26/lordevo-x402", "source": "github", "subfolder": "mcp-registry" },
   "version": "1.1.0",

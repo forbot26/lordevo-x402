@@ -1,7 +1,7 @@
 {
   "name": "lordevo-x402",
   "version": "0.1.0",
-  "description": "Client for Lordevo's pay-per-call web, DNS, email and domain checks for AI agents: 33 tools from $0.01, paid with x402 (USDC on Base). No account or API key.",
+  "description": "Client for Lordevo's pay-per-call web, DNS, email and domain checks and data tools for AI agents: dozens of tools from under a cent per call, paid with x402 (USDC on Base). No account or API key.",
   "type": "module",
   "main": "src/index.js",
   "types": "src/index.d.ts",
